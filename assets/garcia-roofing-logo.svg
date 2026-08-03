@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-labelledby="title desc">
+  <title id="title">Garcia Roofing</title><desc id="desc">A worker on a roof above the words Garcia Roofing</desc>
+  <defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff159"/><stop offset=".48" stop-color="#d8be00"/><stop offset="1" stop-color="#8d7600"/></linearGradient><filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="3"/><feOffset dy="3"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g fill="#0a0a0a"><path d="M42 150h214L412 47l166 110h103v16H572L412 72 266 164H42z"/><path d="M557 78h31v77h-31z"/><circle cx="292" cy="72" r="14"/><path d="M276 83l34-4 22 22-12 10-18-16-16 28-9 42h-22l8-53-14 26-20 18-11-11 18-20 21-40z"/><path d="M303 111l38 30-10 12-41-27z"/></g>
+  <text x="360" y="214" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-3" fill="url(#gold)" stroke="#080808" stroke-width="8" paint-order="stroke" filter="url(#shadow)">Garcia Roofing</text>
+</svg>

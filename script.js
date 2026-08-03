@@ -13,10 +13,10 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
 }));
 
 const tabContent = {
-  inspection: { number: '01', label: 'Clarity from day one', title: 'Transparent roofing inspections', copy: 'Use modern inspection tools and clear photo documentation to show homeowners exactly what is happening on their roof—without confusing jargon or pressure.' },
-  install: { number: '02', label: 'Protection in every detail', title: 'Exceptional roof installation', copy: 'Explain how your crew protects the home and landscaping, uses high-quality materials, and delivers careful workmanship at every step.' },
-  management: { number: '03', label: 'One reliable point of contact', title: 'Dedicated project management', copy: 'Show how an on-site project lead coordinates the crew, provides timely updates, and makes sure the property is spotless before completion.' },
-  aftercare: { number: '04', label: 'Support that lasts', title: 'A dependable after-care program', copy: 'Describe your warranty, maintenance visits, follow-up inspections, and long-term commitment to every roofing customer.' }
+  inspection: { number: '01', label: 'Serving the region since 2007', title: 'Local experience that matters', copy: 'Garcia Roofing has spent more than 18 years serving homeowners and property owners throughout Roanoke and nearby Southwest Virginia communities.' },
+  install: { number: '02', label: 'Led by owner Mauricio Garcia', title: 'Family-owned, personal service', copy: 'Work with a local company that takes time to understand your goals, explain the work clearly, and give every project attentive care.' },
+  management: { number: '03', label: 'Residential and commercial capabilities', title: 'Projects large and small', copy: 'From a focused roof repair to replacement, siding, remodeling, or a larger commercial need, Garcia Roofing is ready to discuss your project.' },
+  aftercare: { number: '04', label: 'Attentive customer care', title: 'Support from start to finish', copy: 'Garcia Roofing stays focused on customer care throughout the project and passes applicable manufacturer warranties through to the customer.' }
 };
 
 document.querySelectorAll('.tabs button').forEach(button => {
@@ -51,21 +51,6 @@ document.querySelectorAll('.faq-item button').forEach(button => {
     }
   });
 });
-
-const reviews = [
-  ['The entire process was organized, transparent, and easier than we expected. Our new roof looks incredible.', 'Placeholder Customer', 'Your City, ST'],
-  ['The crew respected our property, communicated clearly, and finished the work exactly when promised.', 'Sample Homeowner', 'Nearby Town, ST'],
-  ['From the first inspection to the final cleanup, we always knew what was happening and what came next.', 'Example Client', 'Local Community, ST']
-];
-let reviewIndex = 0;
-function showReview(index) {
-  reviewIndex = (index + reviews.length) % reviews.length;
-  document.getElementById('quote-text').textContent = reviews[reviewIndex][0];
-  document.getElementById('quote-name').textContent = reviews[reviewIndex][1];
-  document.getElementById('quote-place').textContent = reviews[reviewIndex][2];
-}
-document.getElementById('quote-prev').addEventListener('click', () => showReview(reviewIndex - 1));
-document.getElementById('quote-next').addEventListener('click', () => showReview(reviewIndex + 1));
 
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
