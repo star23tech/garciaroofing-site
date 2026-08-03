@@ -13,10 +13,10 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
 }));
 
 const tabContent = {
-  inspection: { number: '01', label: 'Serving the region since 2007', title: 'Local experience that matters', copy: 'Garcia Roofing has spent more than 18 years serving homeowners and property owners throughout Roanoke and nearby Southwest Virginia communities.' },
-  install: { number: '02', label: 'Led by owner Mauricio Garcia', title: 'Family-owned, personal service', copy: 'Work with a local company that takes time to understand your goals, explain the work clearly, and give every project attentive care.' },
-  management: { number: '03', label: 'Residential and commercial capabilities', title: 'Projects large and small', copy: 'From a focused roof repair to replacement, siding, remodeling, or a larger commercial need, Garcia Roofing is ready to discuss your project.' },
-  aftercare: { number: '04', label: 'Attentive customer care', title: 'Support from start to finish', copy: 'Garcia Roofing stays focused on customer care throughout the project and passes applicable manufacturer warranties through to the customer.' }
+  inspection: { label: 'Serving the region since 2007', title: 'Local experience that matters', copy: 'Garcia Roofing has spent more than 18 years serving homeowners and property owners throughout Roanoke and nearby Southwest Virginia communities.' },
+  install: { label: 'Led by owner Mauricio Garcia', title: 'Family-owned, personal service', copy: 'Work with a local company that takes time to understand your goals, explain the work clearly, and give every project attentive care.' },
+  management: { label: 'Residential and commercial capabilities', title: 'Projects large and small', copy: 'From a focused roof repair to replacement, siding, remodeling, or a larger commercial need, Garcia Roofing is ready to discuss your project.' },
+  aftercare: { label: 'Attentive customer care', title: 'Support from start to finish', copy: 'Garcia Roofing stays focused on customer care throughout the project and passes applicable manufacturer warranties through to the customer.' }
 };
 
 document.querySelectorAll('.tabs button').forEach(button => {
@@ -28,7 +28,6 @@ document.querySelectorAll('.tabs button').forEach(button => {
     button.classList.add('active');
     button.setAttribute('aria-selected', 'true');
     const content = tabContent[button.dataset.tab];
-    document.querySelector('.panel-number').textContent = content.number;
     document.getElementById('tab-label').textContent = content.label;
     document.getElementById('tab-title').textContent = content.title;
     document.getElementById('tab-copy').textContent = content.copy;
